@@ -166,10 +166,13 @@ mahadev-medical-store/
 ## 🎨 Design System
 
 ### Color Palette
-- **Primary**: Blue (`#0ea5e9`)
-- **Secondary**: Green (`#22c55e`)
-- **Neutral**: Gray scale
-- **Accents**: Red, Yellow, Purple
+-Primary: Olive Green (#556B2F)
+-Secondary: Sage Green (#A8B89A)
+-Background: Warm Ivory (#F8F7F2)
+-Cards: Soft Cream (#FCFBF7)
+-Accent: Champagne Gold (#C9A227)
+-Text: Charcoal (#2F2F2F)
+-Border: Soft Olive Grey (#D8DDD0)
 
 ### Typography
 - **Headings**: Bold, large sizes
