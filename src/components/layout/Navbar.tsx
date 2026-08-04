@@ -6,6 +6,7 @@ import { motion } from 'framer-motion'
 import { FiMenu, FiX, FiGlobe } from 'react-icons/fi'
 import { useTranslation } from '@/hooks/useTranslation'
 import { useLanguageStore } from '@/store/languageStore'
+import SearchBar from '@/components/layout/SearchBar'
 
 const Navbar = () => {
   const { t } = useTranslation()
@@ -37,6 +38,11 @@ const Navbar = () => {
             </div>
             <span className="hidden sm:block font-bold text-lg text-neutral-900">Mahadev</span>
           </Link>
+
+          {/* Search (desktop) */}
+          <div className="hidden lg:flex flex-1 justify-center px-4">
+            <SearchBar />
+          </div>
 
           {/* Desktop Menu */}
           <div className="hidden lg:flex items-center space-x-8">
