@@ -1,8 +1,8 @@
 'use client'
 
+import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { useTranslation } from '@/hooks/useTranslation'
-import CategoryModal from '@/components/ui/CategoryModal'
 
 const CategoriesSection = () => {
   const { t } = useTranslation()
@@ -35,14 +35,14 @@ const CategoriesSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.05 }}
             >
-              <CategoryModal category={category.slug}>
+              <Link href={`/products?category=${category.slug}`}>
                 <div className="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-all cursor-pointer group">
                   <div className="text-4xl mb-3 group-hover:scale-110 transition-transform">{category.icon}</div>
                   <p className="font-semibold text-neutral-900 group-hover:text-primary-600 transition-colors text-sm md:text-base">
                     {category.label}
                   </p>
                 </div>
-              </CategoryModal>
+              </Link>
             </motion.div>
           ))}
         </div>
